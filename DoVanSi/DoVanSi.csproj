@@ -5,6 +5,11 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <StartupObject>TemperatureConverter.Program</StartupObject>
   </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="buoi2\" />
+  </ItemGroup>
 
 </Project>
